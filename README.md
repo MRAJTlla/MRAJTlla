@@ -3,7 +3,7 @@
 Este es un proyecto web ficticio de una tienda de iPhones ubicada en **Buenos Aires, Argentina**, fundada en 2015.
 
 ##  Demo en GitHub Pages
- https://TU_USUARIO.github.io/TU_REPOSITORIO/
+ [https://MRAJTlla.github.io/MRAJTlla/](https://mrajtlla.github.io/MRAJTlla/)
 
 ##  Estructura
 - index.html → Inicio con carrusel autoplay infinito
